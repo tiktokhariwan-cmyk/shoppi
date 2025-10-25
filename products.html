@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Produkte — SmartShop</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <div class="brand"><div class="logo">S</div><h1>SmartShop</h1></div>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="products.html">Produkte</a>
+        <a href="checkout.html" class="btn primary">Zur Kasse</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="tool-row">
+      <input id="search" placeholder="Suche..." />
+      <select id="categoryFilter">
+        <option value="all">Alle Kategorien</option>
+        <option value="clothes">Kleidung</option>
+        <option value="tech">Elektronik</option>
+        <option value="home">Haushalt</option>
+        <option value="sale">Sale</option>
+      </select>
+      <label class="switch"><input id="darkToggle" type="checkbox"/><span>Dark</span></label>
+    </div>
+
+    <section id="grid" class="grid"></section>
+  </main>
+
+  <div id="cartMini" class="cart-mini" aria-live="polite" hidden>
+    <strong>Warenkorb</strong>
+    <div id="cartCount">0</div>
+    <a href="checkout.html" class="btn small">Zur Kasse</a>
+  </div>
+
+  <footer class="container footer">
+    © <span id="year2"></span> SmartShop — Demo.
+  </footer>
+
+<script src="app.js"></script>
+</body>
+</html>

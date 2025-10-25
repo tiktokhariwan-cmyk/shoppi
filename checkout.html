@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Checkout — SmartShop</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <div class="brand"><div class="logo">S</div><h1>SmartShop</h1></div>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="products.html">Produkte</a>
+        <a href="checkout.html" class="btn primary">Zur Kasse</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h2>Checkout — Zahlung & Versand (Demo)</h2>
+    <div class="checkout-grid">
+      <form id="orderForm">
+        <h3>Lieferadresse</h3>
+        <input name="name" placeholder="Vorname Nachname" required />
+        <input name="email" type="email" placeholder="E-Mail" required />
+        <input name="address" placeholder="Straße, Nr." required />
+        <div class="row"><input name="city" placeholder="Stadt" required /><input name="zip" placeholder="PLZ" required /></div>
+
+        <h3>Versand</h3>
+        <label><input type="radio" name="shipping" value="standard" checked/> Standard (3–5 Tage) — €4.90</label>
+        <label><input type="radio" name="shipping" value="express"/> Express (1–2 Tage) — €9.90</label>
+
+        <h3>Zahlung (simuliert)</h3>
+        <label><input type="radio" name="pay" value="card" checked/> Kreditkarte</label>
+        <label><input type="radio" name="pay" value="paypal"/> PayPal</label>
+
+        <div id="cardFields">
+          <input name="cc" placeholder="Kreditkartennummer (Demo)" pattern="\d{12,19}" />
+          <div class="row"><input name="exp" placeholder="MM/YY" /><input name="cvc" placeholder="CVC" /></div>
+        </div>
+
+        <div class="order-summary" id="orderSummary">
+          <h4>Bestellübersicht</h4>
+          <div id="itemsList">Keine Artikel im Warenkorb.</div>
+          <div class="total">Gesamt: <strong id="orderTotal">€0.00</strong></div>
+        </div>
+
+        <button type="submit" class="btn primary">Jetzt bestellen (Demo)</button>
+      </form>
+
+      <aside class="help">
+        <h4>Hinweis</h4>
+        <p>Dies ist ein Demo-Checkout. Es werden keine echten Zahlungen verarbeitet.</p>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="container footer">
+    © <span id="year3"></span> SmartShop — Demo.
+  </footer>
+
+<script src="app.js"></script>
+</body>
+</html>
